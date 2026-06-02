@@ -1,0 +1,5 @@
+# Exclude Secret manifests that contain real values
+*-secret.yaml
+
+# macOS
+.DS_Store
